@@ -1,4 +1,8 @@
-﻿# 🐌 damn-my-slow-skt
+# 이 프로젝트는 damn-my-slow-kt 를 skt로 바꾼 프로젝트입니다. 
+Original repository     @kargnas/damn-my-slow-kt
+ 
+ 
+ # 🐌 damn-my-slow-skt
 
 **SKT 인터넷 요금 → 0원.** SLA 미달 속도를 자동으로 측정하고 요금 감면을 신청해주는 도구.
 
